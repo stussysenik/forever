@@ -1,0 +1,13 @@
+{
+  "name": "@forever/tokens",
+  "version": "0.0.0",
+  "description": "Design tokens as CSS custom properties — the cross-framework styling contract. Inherits across the Shadow DOM boundary, so every host (with or without UnoCSS/Tailwind) can supply it.",
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "tokens.css"
+  ]
+}

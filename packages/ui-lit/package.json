@@ -1,0 +1,34 @@
+{
+  "name": "@forever/ui-lit",
+  "version": "0.0.0",
+  "description": "Portable Lit Web Component primitives + a reactive controller that drives an xstate actor (replacing the @xstate/svelte binding). Client-upgraded; content SSRs via light-DOM slots.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./theme-switcher": {
+      "types": "./dist/theme-switcher.d.ts",
+      "import": "./dist/theme-switcher.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch"
+  },
+  "dependencies": {
+    "@forever/core": "workspace:*",
+    "lit": "^3.2.1",
+    "xstate": "^5.30.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}

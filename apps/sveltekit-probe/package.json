@@ -1,0 +1,28 @@
+{
+  "name": "sveltekit-probe",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real SvelteKit app that consumes @forever/tokens + <x-theme-switcher> under real SSR/hydration — the OpenSpec-002 Phase 1 pass/fail gate. NOT a hello-world: real @sveltejs/kit, real adapter, real SSR.",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node build",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "@forever/core": "workspace:*",
+    "@forever/tokens": "workspace:*",
+    "@forever/ui-lit": "workspace:*"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.2.12",
+    "@sveltejs/kit": "^2.57.0",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "svelte": "^5.55.2",
+    "svelte-check": "^4.1.0",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.7"
+  }
+}
