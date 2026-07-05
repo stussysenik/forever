@@ -22,8 +22,8 @@ import { MachineController } from './machine-controller.js';
 export class ThemeSwitcher extends LitElement {
 	static styles = css`
 		:host {
-			/* Portable: respond to our own container, not the viewport (D4). */
-			container-type: inline-size;
+			/* Shrink-to-fit icon button: no container-type (inline-size containment
+			   would collapse the host to 0 width). */
 			display: inline-flex;
 		}
 		.theme-toggle {

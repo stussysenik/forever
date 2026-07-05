@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="minimal" data-font="inter">
+	<head>
+		<meta charset="utf-8" />
+		<!-- Apply stored theme + font before first paint to prevent a flash of the
+		     wrong theme (FOUC). Mirrors the theme/font xstate machines. -->
+		<script>
+			(function () {
+				try {
+					var t = localStorage.getItem('theme');
+					if (t === 'minimal' || t === 'terminal') document.documentElement.setAttribute('data-theme', t);
+					var f = localStorage.getItem('preferred-font');
+					if (f === 'inter' || f === 'jetbrains' || f === 'crimson')
+						document.documentElement.setAttribute('data-font', f);
+				} catch (e) {}
+			})();
+		</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="view-transition" content="same-origin" />
+		<link rel="icon" href="/favicon.png" />
+		<!-- Preconnect to the font origins so DNS+TLS to Google isn't on the
+		     critical render path (CSS host + the gstatic file host are separate). -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@300;400;500&family=Crimson+Pro:wght@300;400;600&family=Fira+Code:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

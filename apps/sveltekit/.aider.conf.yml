@@ -1,0 +1,13 @@
+# Aider config for this repo — https://aider.chat/docs/config/aider_conf.html
+# API key: aider auto-loads .env from the repo root; put ANTHROPIC_API_KEY there.
+
+model: anthropic/claude-sonnet-4-6
+weak-model: anthropic/claude-haiku-4-5
+edit-format: diff
+
+# Keep git history curated — review aider's edits and commit yourself.
+auto-commits: false
+
+# Watch mode: edit a file in VS Code, leave a comment ending in "AI!"
+# (e.g. `// make this responsive AI!`) and aider acts on it.
+watch-files: true
